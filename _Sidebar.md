@@ -8,7 +8,9 @@
 
 ### Troubleshooting
 
-- [Catalog](https://github.com/RandomKiddo/ChocolateMod/wiki/Troubleshooting)
+* [Catalog](https://github.com/RandomKiddo/ChocolateMod/wiki/Troubleshooting)
+    - [A0.0 - Mixins](https://github.com/RandomKiddo/ChocolateMod/wiki/A0.0)
+
 
 
 ### Other Pages

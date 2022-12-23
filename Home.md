@@ -29,6 +29,9 @@ ___
 
 ### Pages
 
+* [Additions Page](https://github.com/RandomKiddo/ChocolateMod/wiki/Additions) - Additions the mod creates
+* [Troubleshooting Page](https://github.com/RandomKiddo/ChocolateMod/wiki/Troubleshooting) - Troubleshooting Issues
+
 ___
 
 [Back to Top](#chocolate-mod)

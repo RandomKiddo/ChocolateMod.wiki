@@ -1,0 +1,1 @@
+The `ChocolateMod` repository is hosted by `Github`, licensed by the `GNU GPLv3 License`, and is maintained by `RandomKiddo` - `© 2021-2022`

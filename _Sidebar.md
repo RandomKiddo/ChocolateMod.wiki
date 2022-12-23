@@ -1,7 +1,6 @@
 # Chocolate Mod Wiki
 
 - [Home](https://github.com/RandomKiddo/ChocolateMod/wiki)
-
 ### Additions
 
 - [Catalog](https://github.com/RandomKiddo/ChocolateMod/wiki/Additions)

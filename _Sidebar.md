@@ -1,7 +1,5 @@
 # Chocolate Mod Wiki
 
-___
-
 - [Home](https://github.com/RandomKiddo/ChocolateMod/wiki)
 
 ___

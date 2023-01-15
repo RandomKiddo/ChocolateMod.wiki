@@ -14,3 +14,4 @@
 ### Other Pages
 
 - [FAQ](https://github.com/RandomKiddo/ChocolateMod/wiki/FAQ)
+- [Collaborators](https://github.com/RandomKiddo/ChocolateMod/wiki/Collaborators)

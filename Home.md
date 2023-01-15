@@ -23,7 +23,8 @@ The Chocolate mod, the repository, and the source code (and related) are all lic
 For more information, see [GNU's Website](https://www.gnu.org/licenses/gpl-3.0.en.html) or the license directly [here](https://github.com/RandomKiddo/ChocolateMod/blob/master/LICENSE)
 
 `Copyright © 2021 RandomKiddo` <br>
-`Copyright © 2022 RandomKiddo`
+`Copyright © 2022 RandomKiddo, danield33` <br>
+`Copyright © 2023 RandomKiddo`
 
 ___
 

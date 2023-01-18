@@ -6,7 +6,7 @@ ___
 
 ### RandomKiddo
 
-The leader of the programming team and the original creator of the mod. Works on everything \:D
+Description
 
 Years Active on Project: 2021-Present
 
@@ -18,16 +18,52 @@ ___
 
 ### danield33
 
-A lead programmer on the team. Mainly works with programming, merge conflicts, pull request reviews, and general support.
+Description
 
 Years Active on Project: 2022-Present
 
-Copyrights Held: © 2022
+Copyrights Held: © 2022-2023
 
 [Profile Link](https://github.com/danield33)
 
 ___
 
+### NithilB
+
+Description
+
+Years Active on Project: 2023-Present
+
+Copyrights Held: © 2023
+
+[Profile Link](https://github.com/NithilB)
+
+___
+
+### pranavmoola
+
+Description
+
+Years Active on Project: 2023-Present
+
+Copyrights Held: © 2023
+
+[Profile Link](https://github.com/pranavmoola)
+
+___
+
+### Mag1cmang0
+
+Description
+
+Years Active on Project: 2022-Present
+
+Copyrights Held: © 2023
+
+[Profile Link](https://github.com/Mag1cmang0)
+
+___
+
 [Back to Top](#collaborators)
 
-<sub>This page was last edited on 01.15.23 by `RandomKiddo`</sub>
+<sub>This page was last edited on 01.18.23 by `RandomKiddo`</sub>

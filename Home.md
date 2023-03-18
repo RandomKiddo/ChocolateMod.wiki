@@ -20,7 +20,7 @@ ___
 5. [Mag1cmang0](https://github.com/Mag1cmang0)
 6. [SpicyNik](https://github.com/SpicyNik)
 
-See descriptions on the [main README page](https://github.com/RandomKiddo/ChocolateMod/README.md/)!
+See descriptions on the [main README page!](https://github.com/RandomKiddo/ChocolateMod/blob/master/README.md)
 
 ___
 

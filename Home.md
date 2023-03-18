@@ -14,6 +14,13 @@ ___
 ### Contributors
 
 1. [RandomKiddo](https://github.com/RandomKiddo)
+2. [danield33](https://github.com/danield33)
+3. [NithilB](https://github.com/NithilB)
+4. [pranavmoola](https://github.com/pranavmoola)
+5. [Mag1cmang0](https://github.com/Mag1cmang0)
+6. [SpicyNik](https://github.com/SpicyNik)
+
+See descriptions on the [main README page](https://github.com/RandomKiddo/ChocolateMod/README.md/)!
 
 ___
 
@@ -24,7 +31,7 @@ For more information, see [GNU's Website](https://www.gnu.org/licenses/gpl-3.0.e
 
 `Copyright © 2021 RandomKiddo` <br>
 `Copyright © 2022 RandomKiddo, danield33` <br>
-`Copyright © 2023 RandomKiddo`
+`Copyright © 2023 RandomKiddo, danield33, NithilB, pranavmoola, Mag1cmang0`
 
 ___
 
@@ -37,4 +44,4 @@ ___
 
 [Back to Top](#chocolate-mod)
 
-<sub>This page was last edited on 01.15.23 by `RandomKiddo`</sub>
+<sub>This page was last edited on 03.17.2023 by `RandomKiddo`</sub>

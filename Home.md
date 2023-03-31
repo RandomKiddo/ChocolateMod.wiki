@@ -19,6 +19,7 @@ ___
 4. [pranavmoola](https://github.com/pranavmoola)
 5. [Mag1cmang0](https://github.com/Mag1cmang0)
 6. [SpicyNik](https://github.com/SpicyNik)
+7. [rayofdoom26](https://github.com/rayofdoom26)
 
 See descriptions on the [main README page!](https://github.com/RandomKiddo/ChocolateMod/blob/master/README.md)
 
@@ -44,4 +45,4 @@ ___
 
 [Back to Top](#chocolate-mod)
 
-<sub>This page was last edited on 03.17.2023 by `RandomKiddo`</sub>
+<sub>This page was last edited on 03.31.2023 by `RandomKiddo`</sub>

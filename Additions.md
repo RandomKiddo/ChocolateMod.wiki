@@ -20,7 +20,7 @@ ___
 |[A-7.0](https://github.com/RandomKiddo/ChocolateMod/wiki/A7.0)| Ores added to the game |
 |[A-8.0](https://github.com/RandomKiddo/ChocolateMod/wiki/A8.0)| World generation modifications to the game |
 |[A-9.0](https://github.com/RandomKiddo/ChocolateMod/wiki/A9.0)| Datagen changes to the game (Advancements) |
-|[A-10.0](https://github.com/RandomKiddo/ChocolateMod/wiki/A10.0)| Items added to the game |
+|[A-10.0](https://github.com/RandomKiddo/ChocolateMod/wiki/A10.0)| Miscellaneous items added to the game |
 |[A-11.0](https://github.com/RandomKiddo/ChocolateMod/wiki/A11.0)| Tools added to the game |
 
 ___

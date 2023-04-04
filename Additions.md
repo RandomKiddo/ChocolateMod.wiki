@@ -19,6 +19,9 @@ ___
 |[A-6.0](https://github.com/RandomKiddo/ChocolateMod/wiki/A6.0)| Fluids added to the game |
 |[A-7.0](https://github.com/RandomKiddo/ChocolateMod/wiki/A7.0)| Ores added to the game |
 |[A-8.0](https://github.com/RandomKiddo/ChocolateMod/wiki/A8.0)| World generation modifications to the game |
+|[A-8.1](https://github.com/RandomKiddo/ChocolateMod/wiki/A8.1)| Trees added to the game |
+|[A-8.2](https://github.com/RandomKiddo/ChocolateMod/wiki/A8.2)| Biomes added to the game |
+|[A-8.21](https://github.com/RandomKiddo/ChocolateMod/wiki/A8.21)| Feature showcase |
 |[A-9.0](https://github.com/RandomKiddo/ChocolateMod/wiki/A9.0)| Datagen changes to the game (Advancements) |
 |[A-10.0](https://github.com/RandomKiddo/ChocolateMod/wiki/A10.0)| Miscellaneous items added to the game |
 |[A-11.0](https://github.com/RandomKiddo/ChocolateMod/wiki/A11.0)| Tools added to the game |
@@ -27,4 +30,4 @@ ___
 
 [Back to Top](#additions-to-vanilla-from-the-chocolate-mod)
 
-<sub>This page was last edited on 04.02.23 by `RandomKiddo`</sub>
+<sub>This page was last edited on 04.04.23 by `RandomKiddo`</sub>

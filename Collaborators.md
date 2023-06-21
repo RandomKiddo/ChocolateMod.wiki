@@ -64,7 +64,7 @@ ___
 
 ### Mag1cmang0
 
-<sub>Lead Texture Designer, Junior Developer</sub>
+<sub>Lead Texture Designer, Junior Developer, Entity Modeler</sub>
 
 Enjoys playing tennis and gaming. Aerospace Engineer at the Ohio State University.
 
@@ -78,7 +78,7 @@ ___
 
 ### SpicyNik
 
-<sub>Creative Director, Texture Designer</sub>
+<sub>Creative Director, Junior Texture Designer</sub>
 
 I am majoring in neuroscience at The Ohio State University. I am an Eagle Scout with troop 200. I like going distance biking. I enjoy playing video games and hanging out with friends. I am a violin player. I also enjoy playing sports casually with friends.
 
@@ -106,4 +106,4 @@ ___
 
 [Back to Top](#collaborators)
 
-<sub>This page was last edited on 03.31.23 by `RandomKiddo`</sub>
+<sub>This page was last edited on 06.21.23 by `RandomKiddo`</sub>

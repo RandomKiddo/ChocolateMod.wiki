@@ -25,9 +25,10 @@ ___
 |[A-9.0](https://github.com/RandomKiddo/ChocolateMod/wiki/A9.0)| Datagen changes to the game (Advancements) |
 |[A-10.0](https://github.com/RandomKiddo/ChocolateMod/wiki/A10.0)| Miscellaneous items added to the game |
 |[A-11.0](https://github.com/RandomKiddo/ChocolateMod/wiki/A11.0)| Tools added to the game |
+|[A-12.0](https://github.com/RandomKiddo/ChocolateMod/wiki/A12.0)| Commands added to the game |
 
 ___
 
 [Back to Top](#additions-to-vanilla-from-the-chocolate-mod)
 
-<sub>This page was last edited on 04.04.23 by `RandomKiddo`</sub>
+<sub>This page was last edited on 06.21.23 by `RandomKiddo`</sub>
